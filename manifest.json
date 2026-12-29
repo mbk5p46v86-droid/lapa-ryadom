@@ -1,0 +1,12 @@
+{
+  "name": "Лапа рядом",
+  "short_name": "Лапа рядом",
+  "description": "Офлайн-календарь здоровья питомцев",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#bfdce7",
+  "lang": "ru",
+  "icons": []
+}
